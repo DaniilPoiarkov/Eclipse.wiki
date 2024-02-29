@@ -11,7 +11,7 @@ Text must be at least 1 char long.
 
 ## Test cases:
 
-1. Happy path:
+### 1. Happy path:
 
 1.1.
 * Given: User clicked 'Suggest' button.
@@ -23,7 +23,7 @@ Text must be at least 1 char long.
 * When: User clicks '/cancel' button.
 * Then: Localized message with 'Okay' sent.
 
-2. Empty text:
+### 2. Empty text:
 
 2.1.
 * Given: User clicked 'Suggest' button.
@@ -51,7 +51,7 @@ Text must be at least 1 char long and less or equal than 125 chars.
 * When: Add new item with valid data.
 * Then: Localized message that limit reached sent.
 
-3. Finish item:
+### 3. Finish item:
 
 3.1.
 * Given: User has at least 2 todo items in list.
@@ -63,14 +63,14 @@ Text must be at least 1 char long and less or equal than 125 chars.
 * When: Click 'My list' button. then click at item to finish it.
 * Then: Localized message that all items finished sent.
 
-4. Go back:
+### 4. Go back:
 
 4.1.
 * Given: User has at least 1 todo item and opened 'My list'.
 * When: Click 'Go back' button.
 * Then: Localized message 'As you wish' sent.
 
-5. My list:
+### 5. My list:
 
 5.1.
 * Given: User has at least 1 todo item.
@@ -82,21 +82,21 @@ Text must be at least 1 char long and less or equal than 125 chars.
 * When: Go to 'Todo items' menu and click 'My list'.
 * Then: Localized message with suggestion to add plan as now it is empty.
 
-6. Cancel creation:
+### 6. Cancel creation:
 
 6.1.
 * Given: User clicked 'Add todo item' and recieved message with asking for text and suggestion to click '/cancel' to cancel creation.
 * When: Click '/cancel'.
 * Then: New item is not created and user returned to todo items menu.
 
-7. Happy path:
+### 7. Happy path:
 
 7.1.
 * Given: User has less than 7 todo items and clicked 'Todo items' button.
 * When: Click 'Add todo item' and enter valid text.
 * Then: New item added and present in list after clicking 'My list' button.
 
-8. Empty message:
+### 8. Empty message:
 
 8.1.
 * Given: User in 'Todo Items' menu.
@@ -106,7 +106,7 @@ Text must be at least 1 char long and less or equal than 125 chars.
 # Reminders
 ## Test cases
 
-1. Happy path:
+### 1. Happy path:
 
 1.1.
 * Given: User in 'Reminders' menu and clicks 'Remind me' button.
@@ -118,14 +118,14 @@ Text must be at least 1 char long and less or equal than 125 chars.
 * When: Click '/cancel' button.
 * Then: Localized 'Okay' message sent.
 
-2. Invalid time:
+### 2. Invalid time:
 
 2.1.
 * Given: User in 'Reminders' menu and clicks 'Remind me' button.
 * When: Enter any text and invalid time.
 * Then: Localized message that time format is invalid recieved.
 
-3. Empty text:
+### 3. Empty text:
 * Given: User in 'Reminders' menu and clicks 'Remind me' button.
 * When: User sent sticker/photo/video.
 * Then: Localized message that text cannot be empty sent.
