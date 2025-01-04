@@ -1,4 +1,4 @@
-#Types of events
+# Types of events
 
 1. `Suggestion sent` - should send notification.
 2. `Todo item finished` - should increase statistics for finished todos.
