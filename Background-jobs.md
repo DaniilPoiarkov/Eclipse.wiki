@@ -42,4 +42,24 @@ One off jobs exist for background processing if some heavy operation needed.
 
 
 # Regular - Application
+
+## Archive mood records
+
+On the first day of each month at midnight.
+
+Archives the mood records older than 7 days.
+
+
+## Outbox to inbox messages converting.
+
+[WIP]
+
+
+## Delete processed inbox and outbox messages
+
+Daily. Deletes all successfully processed messages.
+
+
+## Process Inbox messages
+
 [WIP]
