@@ -63,3 +63,14 @@ Daily. Deletes all successfully processed messages.
 ## Process Inbox messages
 
 [WIP]
+
+
+# Use-case specific jobs
+
+## Send reminder job
+
+Scheduled as a side effect of create reminder flow.
+
+## Reschedule reminders background job
+
+On application start reschedules all reminders. Implemented as a background job to enhance application startup.
